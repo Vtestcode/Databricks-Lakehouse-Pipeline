@@ -1,0 +1,9 @@
+
+pyspark
+delta-spark
+dbt-core
+dbt-databricks
+great-expectations
+pandas
+gradio
+python-dotenv

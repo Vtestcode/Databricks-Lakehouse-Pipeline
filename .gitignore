@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+uploads/
+tables_runtime/
+.ivy2/
+
+dbt_project/logs/
+dbt_project/target/
+dbt_project/seeds/silver_sales.csv

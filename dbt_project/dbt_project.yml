@@ -1,0 +1,24 @@
+
+name: lakehouse_pipeline
+version: "1.0"
+config-version: 2
+
+profile: databricks_profile
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+flags:
+  use_managed_iceberg: true
+  use_concurrent_microbatch: true
+
+models:
+  lakehouse_pipeline:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+
+seeds:
+  lakehouse_pipeline:
+    +schema: default
